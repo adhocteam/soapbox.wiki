@@ -1,3 +1,5 @@
+In rough descending order of priority. TODO: flesh out descriptions and associate with GH issues.
+
 * Activity feed
 * Monitoring / metrics on web UI
 * Centralized logging
