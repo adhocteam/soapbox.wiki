@@ -1,4 +1,4 @@
-In rough descending order of priority. TODO: flesh out descriptions and associate with GH issues.
+In rough descending order of priority. TODO: flesh out descriptions and associate with GH issues. Also, need to group into releases.
 
 * Activity feed
 * Monitoring / metrics on web UI
