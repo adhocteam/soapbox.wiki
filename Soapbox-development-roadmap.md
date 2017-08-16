@@ -1,17 +1,18 @@
-* Hosting static web apps
-* CDN option
-* Hosting cron jobs
-* Hosting non-web apps (i.e., Slack bots)
-* Feature flags
-* Secrets management
 * Activity feed
-* Custom DNS
+* Monitoring / metrics on web UI
+* Centralized logging
+* Hosting static web apps
+* Hosting non-web apps (i.e., Slack bots)
 * Automatic TLS (Let's Encrypt/ACME)
-* CI/CD hooks
 * BYO VPC
+* CDN option
+* Custom DNS
+* Hosting cron jobs
+* Secrets management
+* CI/CD hooks
+* Feature flags
 * Google Cloud Platform support
 * Azure support
 * Public status page
 * Release management hooks / changelog generation
 * Automatic environment promotion
-* Centralized logging
