@@ -38,15 +38,11 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
   * Example: Limbo - it's a chat bot
   * Next steps: research aka a spike 
 
-* Automatic TLS (Let's Encrypt/ACME)
-** 
+* Automatic TLS (Let's Encrypt/ACME) 
 
 * BYO VPC (gov-connect) 
-* 
-
 
 * CDN option
-**
 
 * Custom DNS
 * Hosting cron jobs
@@ -59,6 +55,6 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
 * Release management hooks / changelog generation
 * Automatic environment promotion
 * User Groupings
-** Teams, orgs, etc.
+  * Teams, orgs, etc.
 * Notifications
-** 3rd party API
+  * 3rd party API
