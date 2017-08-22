@@ -1,42 +1,42 @@
 In rough descending order of priority. TODO: flesh out descriptions and associate with GH issues. Also, need to group into releases.
 
 * Activity feed
-** Activity feed table
-*** elements: user, time-stamp, notes, app_id
-*** user or platform-initiated
-** UI display of records (in desc?)
-*** at the user level (for now) across all apps
-*** filter down?
-** to-do: mock-ups of the feed to ensure user activities to inform back-end decisions
+  * Activity feed table
+    * elements: user, time-stamp, notes, app_id
+    * user or platform-initiated
+  * UI display of records (in desc?)
+    * at the user level (for now) across all apps
+    * filter down?
+  * to-do: mock-ups of the feed to ensure user activities to inform back-end decisions
 
 * Monitoring / metrics on web UI
-** leverage existing APIs (cloudwatch) coupled with Soapbox-driven metrics
-** Low-hanging fruit: latency (50th%, 95th%), request rate (http codes), utilization (CPU, RAM), network
-** Scope: at application-level
-** Long-term: connect to alerting services/alarm thresholds 
-** UI needs: visualizations, d3?
-** Design decisions: stateless (one-time) statuses or over-time metrics? -> gets involved
-*** for now: stateless statuses
-** Dev notes/needs: cloudwatch documentation, helpful API-design case i.e. instantaneous -> over-time
+  * leverage existing APIs (cloudwatch) coupled with Soapbox-driven metrics
+  * Low-hanging fruit: latency (50th%, 95th%), request rate (http codes), utilization (CPU, RAM), network
+  * Scope: at application-level
+  * Long-term: connect to alerting services/alarm thresholds 
+  * UI needs: visualizations, d3?
+  * Design decisions: stateless (one-time) statuses or over-time metrics? -> gets involved
+    * for now: stateless statuses
+  * Dev notes/needs: cloudwatch documentation, helpful API-design case i.e. instantaneous -> over-time
 
 * Centralized logging
-** Thesis: should not need to ssh into instance (danger-danger)
-** Scope: instance level, application level
-** Current-state: Leverage Runit, built-in ability to log to a port
-** Elements: app_id, instance_id
-** UI needs: expose logs to UI (hold-off)
-** References: Kibana, #engineering-chat
-** [shorter-term] considerations: not designing out certain logging providers
-** [longer-term] Considerations: PII scrubbing
-** Gov-connection: PII (SSNs, TINs, Names, Emails, DOBs, etc.)
+  * Thesis: should not need to ssh into instance (danger-danger)
+  * Scope: instance level, application level
+  * Current-state: Leverage Runit, built-in ability to log to a port
+  * Elements: app_id, instance_id
+  * UI needs: expose logs to UI (hold-off)
+  * References: Kibana, #engineering-chat
+  * [shorter-term] considerations: not designing out certain logging providers
+  * [longer-term] Considerations: PII scrubbing
+  * Gov-connection: PII (SSNs, TINs, Names, Emails, DOBs, etc.)
 
 * Hosting static web apps
-** Initial approach: repo + a dockerfile (that includes all depdencies e.g. jekyll, hugo)
-** Tasks: creates cloudfront distribution + S3 bucket when creating an app; run docker, copy to s3, invalidate cache
+  * Initial approach: repo + a dockerfile (that includes all depdencies e.g. jekyll, hugo)
+  * Tasks: creates cloudfront distribution + S3 bucket when creating an app; run docker, copy to s3, invalidate cache
 
 * Hosting non-web apps (i.e., Slack bots)
-** Example: Limbo - it's a chat bot
-** Next steps: research aka a spike 
+  * Example: Limbo - it's a chat bot
+  * Next steps: research aka a spike 
 
 * Automatic TLS (Let's Encrypt/ACME)
 ** 
