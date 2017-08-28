@@ -18,6 +18,7 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
   * Design decisions: stateless (one-time) statuses or over-time metrics? -> gets involved
     * for now: stateless statuses
   * Dev notes/needs: cloudwatch documentation, helpful API-design case i.e. instantaneous -> over-time
+  * https://github.com/adhocteam/soapbox/issues/104
 
 * Centralized logging
   * Thesis: should not need to ssh into instance (danger-danger)
