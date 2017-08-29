@@ -30,6 +30,7 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
   * [shorter-term] considerations: not designing out certain logging providers
   * [longer-term] Considerations: PII scrubbing
   * Gov-connection: PII (SSNs, TINs, Names, Emails, DOBs, etc.)
+  * https://github.com/adhocteam/soapbox/issues/132
 
 * Hosting static web apps
   * Initial approach: repo + a dockerfile (that includes all depdencies e.g. jekyll, hugo)
