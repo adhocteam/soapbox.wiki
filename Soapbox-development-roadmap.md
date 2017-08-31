@@ -8,6 +8,7 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
     * at the user level (for now) across all apps
     * filter down?
   * to-do: mock-ups of the feed to ensure user activities to inform back-end decisions
+  * https://github.com/adhocteam/soapbox/issues/68
 
 * Monitoring / metrics on web UI
   * leverage existing APIs (cloudwatch) coupled with Soapbox-driven metrics
@@ -35,6 +36,7 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
 * Hosting static web apps
   * Initial approach: repo + a dockerfile (that includes all depdencies e.g. jekyll, hugo)
   * Tasks: creates cloudfront distribution + S3 bucket when creating an app; run docker, copy to s3, invalidate cache
+  * https://github.com/adhocteam/soapbox/issues/138
 
 * Hosting non-web apps (i.e., Slack bots)
   * Example: Limbo - it's a chat bot
