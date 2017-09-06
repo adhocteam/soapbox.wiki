@@ -42,15 +42,16 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
   * Example: Limbo - it's a chat bot
   * Next steps: research aka a spike 
 
-* Automatic TLS (Let's Encrypt/ACME) 
+* BYO VPC (gov-connect) (moved up 9/6)
 
-* BYO VPC (gov-connect) 
+* Secrets management (moved up 9/6)
+
+* Automatic TLS (Let's Encrypt/ACME) 
 
 * CDN option
 
 * Custom DNS
 * Hosting cron jobs
-* Secrets management
 * CI/CD hooks
 * Feature flags
 * Google Cloud Platform support
