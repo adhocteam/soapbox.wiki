@@ -41,6 +41,7 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
 * Hosting non-web apps (i.e., Slack bots)
   * Example: Limbo - it's a chat bot
   * Next steps: research aka a spike 
+  * https://github.com/adhocteam/soapbox/issues/113
 
 * BYO VPC (gov-connect) (moved up 9/6)
 
