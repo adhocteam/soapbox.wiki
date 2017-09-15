@@ -49,6 +49,10 @@ In rough descending order of priority. TODO: flesh out descriptions and associat
   * Separately but related, allow the user to supply AWS creds such that we can call AWS API on their behalf to get a list of VPCs to populate the front-end (alternative to them typing in a VPC ID), see issue https://github.com/adhocteam/soapbox/issues/152
 
 * Secrets management (moved up 9/6)
+  * Use AWS KMS to encrypt and provide programmatic access to application secrets, such as database credentials, API keys, etc.
+  * Should integrate with configuration
+  * Should be auditable by the user
+  * Ideally, app gets secrets from a service at boot-time, and secrets are not exposed on the running instance (eg., in env var files for runit, or in memory as environment variables)
 
 * Automatic TLS (Let's Encrypt/ACME) 
 
